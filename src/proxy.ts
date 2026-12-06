@@ -6,7 +6,11 @@ const localeMiddleware = createMiddleware(routing);
 
 export default function proxy(request: NextRequest) {
   const pathname = request.nextUrl.pathname;
-  if (pathname === '/mitzone/privacy' || pathname === '/mitzone/delete-account') {
+  if (
+    pathname === '/mitzone/privacy' ||
+    pathname === '/mitzone/delete-account' ||
+    pathname === '/mitzone/child-safety'
+  ) {
     return NextResponse.next();
   }
   return localeMiddleware(request);
