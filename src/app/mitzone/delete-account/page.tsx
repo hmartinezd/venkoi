@@ -11,7 +11,7 @@ export default function MitzoneDeleteAccountPage() {
 
       <h2>Request deletion by email</h2>
       <ol>
-        <li>Email <a href="mailto:josemolina0425@gmail.com?subject=Mitzone%20account%20deletion">josemolina0425@gmail.com</a> with the subject “Mitzone account deletion.”</li>
+        <li>Email <a href="mailto:hello@venkoi.com?subject=Mitzone%20account%20deletion">hello@venkoi.com</a> with the subject “Mitzone account deletion.”</li>
         <li>Send it from the email address you use to sign in to Mitzone, if you can. Ask us to delete your account. If you no longer have access to that email address, tell us so we can work with you to verify the request.</li>
       </ol>
       <p>Do not send your password or a verification code.</p>

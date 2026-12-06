@@ -25,7 +25,7 @@ export default function MitzonePrivacyPage() {
       <p>You can delete your account in the app under <strong>Settings → Delete account</strong>, or <Link href={{ pathname: "/mitzone/delete-account" }}>request deletion on the web</Link> without reinstalling the app.</p>
 
       <h2>Contact</h2>
-      <p>For privacy questions or requests, email <a href="mailto:josemolina0425@gmail.com">josemolina0425@gmail.com</a>.</p>
+      <p>For privacy questions or requests, email <a href="mailto:hello@venkoi.com">hello@venkoi.com</a>.</p>
     </>
   );
 }
