@@ -49,3 +49,21 @@ test('pagination cursor validates original timestamp and UUID',()=>{
   assert.deepEqual(parseCursor(code(pick)),pick);
   assert.equal(parseCursor(code({...pick,id:'wrong'})),undefined);
 });
+
+import {confirmedDestination} from '../src/app/mitzone/reports/escalation-destinations';
+
+test('external reporting requires explicit confirmation and allows only fixed official URLs',()=>{
+  for (const input of ['', 'https://example.invalid/?id=private', '__proto__', 'constructor']) {
+    assert.equal(confirmedDestination(input,true),null);
+  }
+  for (const option of ['us','other']) {
+    assert.equal(confirmedDestination(option,false),null);
+    const target=confirmedDestination(option,true);
+    assert.ok(target);
+    const url=new URL(target.href);
+    assert.equal(url.protocol,'https:');
+    assert.equal(url.search,'');
+    assert.equal(url.hash,'');
+    assert.equal(url.hostname,option==='us'?'report.cybertip.org':'www.inhope.org');
+  }
+});

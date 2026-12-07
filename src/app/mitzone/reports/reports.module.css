@@ -11,3 +11,10 @@
 .case dt { font-weight: 650; }
 .case dd { margin: 0 0 .4rem; }
 .actions { display: flex; flex-wrap: wrap; gap: .5rem; }
+.escalation { border-top: 1px solid #c6d6df; padding-top: .7rem; margin-top: .8rem; }
+.escalation summary { cursor: pointer; font-weight: 650; color: #145655; padding-block: .2rem; }
+.escalation label { display: block; font-weight: 650; }
+.escalation select { display: block; width: min(100%, 30rem); color: #152735; background: #fff; border: 1px solid #526a76; font: inherit; padding: .55rem; margin-bottom: .7rem; border-radius: .4rem; }
+.escalation .acknowledge { display: flex; gap: .55rem; align-items: baseline; }
+.external { display: inline-block; margin-block: .65rem; font-weight: 650; }
+.escalation summary:focus-visible, .escalation select:focus-visible, .external:focus-visible { outline: 3px solid #1d7776; outline-offset: 3px; }

@@ -3,6 +3,7 @@ import {cookies} from 'next/headers';
 import {betaReview} from '@/server/mitzone/report-review-beta';
 import {parseCursor, REVIEW_COOKIE, REVIEW_PATH} from '@/server/mitzone/report-review';
 import css from './reports.module.css';
+import {Escalation} from './escalation';
 
 export const dynamic = 'force-dynamic';
 export const metadata:Metadata = {
@@ -41,6 +42,7 @@ export default async function MitzoneReports({searchParams}:{searchParams:Promis
           <dl><dt>Case ID</dt><dd>{report.id}</dd>
           <dt>Reporting account</dt><dd>{report.reporter_user_id}</dd>
           <dt>Reported account</dt><dd>{report.reported_user_id}</dd></dl>
+          <Escalation />
         </li>)}
       </ul>}
       <div className={css.actions}>
