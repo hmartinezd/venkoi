@@ -9,7 +9,9 @@ export default function proxy(request: NextRequest) {
   if (
     pathname === '/mitzone/privacy' ||
     pathname === '/mitzone/delete-account' ||
-    pathname === '/mitzone/child-safety'
+    pathname === '/mitzone/child-safety' ||
+    pathname === '/mitzone/reports' ||
+    pathname === '/mitzone/reports/session'
   ) {
     return NextResponse.next();
   }

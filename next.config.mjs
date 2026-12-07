@@ -42,6 +42,15 @@ const nextConfig = withNextIntl({
             value: 'DENY'
           }
         ]
+      },
+      {
+        source: '/mitzone/reports/:path*',
+        headers: [
+          { key: 'Cache-Control', value: 'private, no-store, max-age=0, must-revalidate' },
+          { key: 'Referrer-Policy', value: 'same-origin' },
+          { key: 'Content-Security-Policy', value: "form-action 'self'; frame-ancestors 'none'; object-src 'none'; base-uri 'none'" },
+          { key: 'X-Robots-Tag', value: 'noindex, nofollow, noarchive' }
+        ]
       }
     ];
   }

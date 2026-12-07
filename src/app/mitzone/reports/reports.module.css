@@ -1,0 +1,13 @@
+.login { display: grid; gap: .5rem; max-width: 26rem; }
+.login label { font-weight: 650; }
+.login input { font: inherit; min-width: 0; padding: .65rem; color: #152735; border: 1px solid #526a76; border-radius: .45rem; background: #fff; margin-bottom: .55rem; }
+.button { width: fit-content; min-height: 44px; color: #fff; background: #145655; font: inherit; font-weight: 650; border: 0; border-radius: .45rem; padding: .45rem 1rem; cursor: pointer; }
+.login input:focus-visible, .button:focus-visible { outline: 3px solid #1d7776; outline-offset: 3px; }
+.error { color: #982124; }
+.reports { list-style: none; padding: 0; display: grid; gap: .85rem; }
+.case { background: #fff; border: 1px solid #c6d6df; padding: 1rem; border-radius: .6rem; }
+.case p { margin: .3rem 0 .7rem; }
+.details { white-space: pre-wrap; }
+.case dt { font-weight: 650; }
+.case dd { margin: 0 0 .4rem; }
+.actions { display: flex; flex-wrap: wrap; gap: .5rem; }
