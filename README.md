@@ -1,6 +1,21 @@
 # Venkoi
 
-The Venkoi marketing and product website. Its current public product is Venkoi Serve; the stable technical product identity remains `serve`. Production Contact and Demo persistence is backed by Neon PostgreSQL; transactional email delivery uses Resend after persistence.
+Venkoi is a software product initiative focused on practical tools for small businesses. **Venkoi Serve** supports restaurant inventory, purchasing, menu, and sales workflows.
+
+**What this repository contains:** The bilingual Venkoi marketing and product website. The Android applications and several platform services are maintained separately.
+
+**My role:** Independent software engineer responsible for product requirements, architecture, and coordinating implementation and validation across Android, web, and backend components.
+
+**Highlights**
+- Next.js, React, TypeScript, and English/Spanish localization.
+- Server-side contact and demo request processing with PostgreSQL and transactional email.
+- Automated regression checks, accessibility, and a structured production delivery workflow.
+
+[Product website](https://venkoi.com) · [Venkoi Terminal on GitHub](https://github.com/hmartinezd/terminal)
+
+Some companion repositories remain private because they contain proprietary product work.
+
+## Technical documentation
 
 ## Stack
 
